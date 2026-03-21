@@ -1,2 +1,3 @@
-# nova-microservice-eewo
-Automated issue comment bot repository
+# Nova Microservice Eewo
+
+Automated issue comment bot repository.
